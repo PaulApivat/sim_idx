@@ -10,6 +10,8 @@ Exploratory repo for Dune Sim IDX. A [quickstart](https://docs.sim.dune.com/idx)
 - [] ensure `sim` executable is available in `$PATH`
 - [] verify CLI
 - [] install pre-configured sample Sim IDX app
+- [] create and authenticate API key
+- [] test listener
 
 
 ### python setup (if needed)
